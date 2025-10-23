@@ -1,8 +1,7 @@
 #include "MyForm.h"
-// #include <Windows.h> // Remove or comment out this line
-
+#include <Windows.h>
 using namespace Project1; // Project name
-int WINAPI; auto WinMain(HINSTANCE, HINSTANCE, LPSTR, ) {
+int WINAPI WinMain(HINSTANCE, HINSTANCE, LPSTR, int) {
     Application::EnableVisualStyles();
     Application::SetCompatibleTextRenderingDefault(false);
     Application::Run(gcnew MyForm);
